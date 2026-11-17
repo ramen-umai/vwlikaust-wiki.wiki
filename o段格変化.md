@@ -9,7 +9,7 @@
 | 4格 | -ón |
 | 無格（5格） | -ul |
 ## 例
-以下は、リンゴを意味する 名詞`Acelbo` の格変化である。
+以下は、リンゴを意味する [名詞`Acelbo`](https://zpdic.ziphil.com/dictionary/10170?kind=exact&number=1) の格変化である。
 | 格 | 変化 |
 | --- | --- |
 | 1格 | Acelbewn |
